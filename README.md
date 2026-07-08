@@ -2,7 +2,7 @@
 
 将学术 PDF 文献提取为 Obsidian Markdown 笔记，并把图片保存为本地 Obsidian 附件。
 
-这个目录本身是一个 agent skill，可被 Codex、Claude Code、OpenClaw、WorkBuddy 等能读取 `SKILL.md` 并运行 Python 脚本的 agent 使用。核心逻辑也可以作为独立命令行脚本运行。
+这个目录本身是一个 agent skill，可被 Codex、Claude Code、OpenClaw等能读取 `SKILL.md` 并运行 Python 脚本的 agent 使用。核心逻辑也可以作为独立命令行脚本运行。
 
 ## 功能
 
