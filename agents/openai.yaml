@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDF Literature to Obsidian"
+  short_description: "Extract literature PDFs into Obsidian notes"
+  default_prompt: "Use $extract-pdf-literature-to-obsidian to extract this paper PDF into my Obsidian literature inbox."
